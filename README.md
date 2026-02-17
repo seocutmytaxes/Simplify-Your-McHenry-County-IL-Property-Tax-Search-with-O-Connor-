@@ -1,0 +1,2 @@
+# Simplify-Your-McHenry-County-IL-Property-Tax-Search-with-O-Connor-
+Property owners across McHenry County rely on accurate records to understand and manage their annual property tax bills. At O'Connor, we take a hands-on approach reviewing assessment details from the McHenry County IL assessor property search and comparing your property to recent sales and similar homes or commercial properties nearby. 
